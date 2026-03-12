@@ -1,0 +1,54 @@
+{% extends 'clinic/base.html' %}
+{% load static %}
+{% block title %}About Firoz Dental Hospital – Expert Dentists in Tirupati Since 2012{% endblock %}
+{% block meta_desc %}Learn about Firoz Dental Hospital – Tirupati's trusted dental clinic since 2012. Modern equipment, experienced dentists, affordable care.{% endblock %}
+{% block canonical_path %}/about/{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb"><a href="{% url 'home' %}">Home</a> › About Us</nav>
+    <h1>About Firoz Dental Hospital</h1>
+    <p>Modern dental care with a personal touch since 2012</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual-wrap">
+        <div class="about-visual-inner">
+          <div class="about-logo-center">
+            <img src="{% static 'images/logo.png' %}" alt="Firoz Dental Hospital">
+            <p>Est. 2012</p>
+          </div>
+        </div>
+        <div class="about-badge">12+ Years of Excellence</div>
+      </div>
+      <div>
+        <span class="eyebrow">Our Story</span>
+        <h2 style="font-size:2.2rem;margin:.5rem 0 1.2rem">Dedicated to Your Dental Health</h2>
+        <p style="color:var(--text-mid);line-height:1.8;margin-bottom:1rem">Firoz Dental Hospital is a modern dental care centre in Tirupati providing advanced dental treatments and cosmetic dentistry services to patients across Tirupati and nearby districts.</p>
+        <p style="color:var(--text-mid);line-height:1.8;margin-bottom:2rem">Since 2012, we have been committed to delivering high-quality, affordable dental care using the latest equipment and highly trained specialists. Our patient-first philosophy ensures a comfortable and stress-free dental experience for everyone.</p>
+        <div class="about-values">
+          <div class="val-item"><span class="val-check">✓</span> Patient Comfort First</div>
+          <div class="val-item"><span class="val-check">✓</span> Modern Dental Technology</div>
+          <div class="val-item"><span class="val-check">✓</span> Affordable Treatments</div>
+          <div class="val-item"><span class="val-check">✓</span> Sterilized Equipment</div>
+          <div class="val-item"><span class="val-check">✓</span> Friendly & Caring Staff</div>
+          <div class="val-item"><span class="val-check">✓</span> Emergency Dental Care</div>
+        </div>
+        <a href="{% url 'appointment' %}" class="btn-primary" style="display:inline-flex;margin-top:2rem">Book Appointment →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-inner">
+      <div class="sbar-item"><span class="sbar-num" data-target="12">12</span><span>+</span><p class="sbar-label">Years Experience</p></div>
+      <div class="sbar-item"><span class="sbar-num" data-target="5000">5000</span><span>+</span><p class="sbar-label">Happy Patients</p></div>
+      <div class="sbar-item"><span class="sbar-num" data-target="8">8</span><span>+</span><p class="sbar-label">Specializations</p></div>
+      <div class="sbar-item"><span class="sbar-num" data-target="100">100</span><span>%</span><p class="sbar-label">Sterilized Equipment</p></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

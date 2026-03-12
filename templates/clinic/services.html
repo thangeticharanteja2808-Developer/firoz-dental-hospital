@@ -1,0 +1,32 @@
+{% extends 'clinic/base.html' %}
+{% load static %}
+{% block title %}Dental Services in Tirupati – Firoz Dental Hospital{% endblock %}
+{% block meta_desc %}Complete dental services in Tirupati – implants, root canal, whitening, orthodontics, cosmetic dentistry. Firoz Dental Hospital.{% endblock %}
+{% block canonical_path %}/services/{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="breadcrumb"><a href="{% url 'home' %}">Home</a> › Services</nav>
+    <h1>Our Dental Services</h1>
+    <p>Comprehensive dental treatments for every member of your family</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {% if services %}
+    <div class="services-grid">
+      {% for service in services %}
+      <a href="{% url 'service_detail' service.slug %}" class="svc-card animate-on-scroll">
+        <div class="svc-icon-wrap"><span class="svc-icon">{{ service.icon }}</span></div>
+        <h3>{{ service.name }}</h3>
+        <p>{{ service.short_description }}</p>
+        <span class="svc-arrow">Learn More →</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p style="text-align:center;color:var(--text-light)">Services will appear here after running: <code>python manage.py loaddata clinic/fixtures/initial_data.json</code></p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

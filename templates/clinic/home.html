@@ -1,0 +1,412 @@
+{% extends 'clinic/base.html' %}
+{% load static %}
+{% block title %}Firoz Dental Hospital – Best Dentist in Tirupati | Book Appointment{% endblock %}
+{% block meta_desc %}Firoz Dental Hospital Tirupati – Expert dental care since 2012. Dental implants, root canal, teeth whitening, orthodontics & cosmetic dentistry. Call +91 98765 43210 or book online!{% endblock %}
+{% block canonical_path %}/{% endblock %}
+
+{% block schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Firoz Dental Hospital",
+  "url": "https://firozdentaltirupati.com",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://firozdentaltirupati.com/services/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+{% endblock %}
+
+{% block content %}
+
+<!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+<section class="hero-wrap" aria-label="Welcome to Firoz Dental Hospital">
+  <div class="hero-bg">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="hero-blob hero-blob-3"></div>
+    <div class="hero-grid-pattern"></div>
+  </div>
+
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge-row">
+        <span class="badge-pill badge-est">🏆 Est. 2012</span>
+        <span class="badge-pill badge-verified">✅ Verified Clinic</span>
+      </div>
+      <h1 class="hero-h1">
+        Advanced Dental Care
+        <span class="hero-gradient-text">for a Healthy Smile</span>
+      </h1>
+      <p class="hero-desc">Providing modern dental treatments and cosmetic dentistry in Tirupati, Andhra Pradesh. Painless procedures, experienced dentists, affordable prices.</p>
+
+      <div class="hero-cta-row">
+        <a href="{% url 'appointment' %}" class="cta-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3h-1V1h-2v2H8V1H6v2H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2zm0 16H5V8h14v11z"/></svg>
+          Book Appointment
+        </a>
+        <a href="https://wa.me/919876543210?text=Hello%2C%20I%20need%20dental%20consultation" class="cta-whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.019-1.374l-.36-.214-3.729.883.928-3.63-.236-.372A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+          WhatsApp Us
+        </a>
+        <a href="tel:+919876543210" class="cta-call">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          +91 98765 43210
+        </a>
+      </div>
+
+      <div class="hero-stats-row">
+        <div class="hstat">
+          <span class="hstat-num" data-target="12">0</span><span class="hstat-unit">+</span>
+          <span class="hstat-label">Years Experience</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="5000">0</span><span class="hstat-unit">+</span>
+          <span class="hstat-label">Happy Patients</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="8">0</span><span class="hstat-unit">+</span>
+          <span class="hstat-label">Services</span>
+        </div>
+        <div class="hstat-divider"></div>
+        <div class="hstat">
+          <span class="hstat-num" data-target="100">0</span><span class="hstat-unit">%</span>
+          <span class="hstat-label">Sterilized</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual-col">
+      <div class="hero-logo-display">
+        <div class="hero-logo-ring hero-ring-1"></div>
+        <div class="hero-logo-ring hero-ring-2"></div>
+        <div class="hero-logo-ring hero-ring-3"></div>
+        <img src="{% static 'images/logo.png' %}" alt="Firoz Dental Hospital" class="hero-logo-img">
+      </div>
+      <div class="hero-float-card hfc-1">
+        <span class="hfc-icon">😊</span>
+        <div><strong>Painless Treatment</strong><span>Modern anesthesia</span></div>
+      </div>
+      <div class="hero-float-card hfc-2">
+        <span class="hfc-icon">⭐</span>
+        <div><strong>4.9★ Rating</strong><span>150+ Reviews</span></div>
+      </div>
+      <div class="hero-float-card hfc-3">
+        <span class="hfc-icon">🏥</span>
+        <div><strong>Emergency Care</strong><span>Same-day available</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCROLLING SERVICES STRIP -->
+<div class="services-strip" aria-label="Services offered">
+  <div class="strip-track">
+    <span>🦷 Dental Implants</span><span>💊 Root Canal</span><span>✨ Teeth Whitening</span>
+    <span>😁 Orthodontics</span><span>💎 Cosmetic Dentistry</span><span>🌿 Gum Treatments</span>
+    <span>🔬 Dental Surgery</span><span>👶 Pediatric Dentistry</span>
+    <span>🦷 Dental Implants</span><span>💊 Root Canal</span><span>✨ Teeth Whitening</span>
+    <span>😁 Orthodontics</span><span>💎 Cosmetic Dentistry</span><span>🌿 Gum Treatments</span>
+    <span>🔬 Dental Surgery</span><span>👶 Pediatric Dentistry</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ SERVICES ═══════════════════════════════ -->
+<section class="section" id="services" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">What We Offer</span>
+      <h2 id="services-heading">Our Dental Services</h2>
+      <p>Comprehensive dental care using the latest technology for all ages — from routine checkups to full smile makeovers.</p>
+    </div>
+    <div class="services-grid">
+      {% if services %}
+        {% for service in services %}
+        <a href="{% url 'service_detail' service.slug %}" class="svc-card" aria-label="{{ service.name }}">
+          <div class="svc-icon-wrap"><span class="svc-icon">{{ service.icon }}</span></div>
+          <h3>{{ service.name }}</h3>
+          <p>{{ service.short_description }}</p>
+          <span class="svc-arrow">Learn More →</span>
+        </a>
+        {% endfor %}
+      {% else %}
+        <a href="{% url 'service_detail' 'dental-implants' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">🦷</span></div><h3>Dental Implants</h3><p>Permanent replacement for missing teeth with a natural look and feel.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'root-canal' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">💊</span></div><h3>Root Canal</h3><p>Pain relief and tooth preservation through modern endodontic treatment.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'teeth-whitening' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">✨</span></div><h3>Teeth Whitening</h3><p>Professional whitening for a brighter, more confident smile.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'orthodontics' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">😁</span></div><h3>Orthodontics</h3><p>Braces and clear aligners to straighten teeth and improve your bite.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'cosmetic-dentistry' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">💎</span></div><h3>Cosmetic Dentistry</h3><p>Veneers, bonding and smile makeovers for a perfect appearance.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'gum-treatments' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">🌿</span></div><h3>Gum Treatments</h3><p>Advanced periodontal care to keep your gums healthy and disease-free.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'dental-surgery' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">🔬</span></div><h3>Dental Surgery</h3><p>Wisdom tooth removal and advanced oral surgical procedures.</p><span class="svc-arrow">Learn More →</span></a>
+        <a href="{% url 'service_detail' 'pediatric-dentistry' %}" class="svc-card"><div class="svc-icon-wrap"><span class="svc-icon">👶</span></div><h3>Pediatric Dentistry</h3><p>Gentle, child-friendly dental care for healthy smiles from an early age.</p><span class="svc-arrow">Learn More →</span></a>
+      {% endif %}
+    </div>
+    <div class="section-cta">
+      <a href="{% url 'services' %}" class="btn-outline">View All Services →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ WHY US ═══════════════════════════════ -->
+<section class="why-section" aria-labelledby="why-heading">
+  <div class="why-bg-pattern"></div>
+  <div class="container">
+    <div class="section-header light-header">
+      <span class="eyebrow eyebrow-light">Why Choose Us</span>
+      <h2 id="why-heading">Why Patients Trust Firoz Dental</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card animate-on-scroll">
+        <div class="why-icon-wrap"><span>🎓</span></div>
+        <h3>Experienced Dentists</h3>
+        <p>Highly qualified dental specialists with 12+ years of clinical expertise in all dental disciplines.</p>
+      </div>
+      <div class="why-card animate-on-scroll" style="animation-delay:.1s">
+        <div class="why-icon-wrap"><span>⚙️</span></div>
+        <h3>Modern Equipment</h3>
+        <p>Latest digital X-rays, laser dentistry and advanced sterilization technology for precise care.</p>
+      </div>
+      <div class="why-card animate-on-scroll" style="animation-delay:.2s">
+        <div class="why-icon-wrap"><span>💰</span></div>
+        <h3>Affordable Prices</h3>
+        <p>Quality dental care at reasonable prices with flexible payment options and EMI facilities.</p>
+      </div>
+      <div class="why-card animate-on-scroll" style="animation-delay:.3s">
+        <div class="why-icon-wrap"><span>🛡️</span></div>
+        <h3>100% Hygienic</h3>
+        <p>Fully sterilized instruments, single-use disposables and a clinically clean environment always.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ APPOINTMENT ═══════════════════════════════ -->
+<section class="section appt-section" id="book-appointment" aria-labelledby="appt-heading">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-left">
+        <span class="eyebrow">Schedule a Visit</span>
+        <h2 id="appt-heading">Book an Appointment</h2>
+        <p>Fill in the form and we'll confirm your appointment within 2 hours. Walk-ins are also welcome during clinic hours.</p>
+        <ul class="appt-perks">
+          <li><span class="perk-check">✓</span> Free first consultation</li>
+          <li><span class="perk-check">✓</span> Morning & evening slots</li>
+          <li><span class="perk-check">✓</span> Same-day emergency care</li>
+          <li><span class="perk-check">✓</span> Confirmation via call & SMS</li>
+          <li><span class="perk-check">✓</span> Kids-friendly clinic</li>
+        </ul>
+        <div class="appt-contact-quick">
+          <a href="tel:+919876543210" class="quick-contact-btn">
+            <span>📞</span> Call: +91 98765 43210
+          </a>
+          <a href="https://wa.me/919876543210" target="_blank" class="quick-contact-btn whatsapp-quick">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+      <div class="appt-form-card">
+        <div class="form-card-header">
+          <img src="{% static 'images/logo.png' %}" alt="Firoz Dental" width="40" height="40">
+          <div>
+            <strong>Book Your Visit</strong>
+            <span>We respond within 2 hours</span>
+          </div>
+        </div>
+        <form method="post" action="{% url 'home' %}#book-appointment" class="appt-form">
+          {% csrf_token %}
+          <div class="form-2col">
+            <div class="form-group">
+              <label for="id_name">Full Name *</label>
+              {{ form.name }}
+            </div>
+            <div class="form-group">
+              <label for="id_phone">Phone Number *</label>
+              {{ form.phone }}
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="id_email">Email Address</label>
+            {{ form.email }}
+          </div>
+          <div class="form-2col">
+            <div class="form-group">
+              <label for="id_service">Select Service</label>
+              {{ form.service }}
+            </div>
+            <div class="form-group">
+              <label for="id_preferred_date">Preferred Date *</label>
+              {{ form.preferred_date }}
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="id_message">Message (optional)</label>
+            {{ form.message }}
+          </div>
+          {% for field in form %}{% if field.errors %}<p class="form-error">{{ field.errors }}</p>{% endif %}{% endfor %}
+          <button type="submit" class="btn-submit">
+            Confirm Appointment
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+{% if testimonials %}
+<section class="section testi-section" aria-labelledby="testi-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Patient Reviews</span>
+      <h2 id="testi-heading">What Our Patients Say</h2>
+      <p>Real experiences from our patients across Tirupati and nearby districts.</p>
+    </div>
+    <div class="testi-grid">
+      {% for t in testimonials %}
+      <article class="testi-card animate-on-scroll" itemscope itemtype="https://schema.org/Review">
+        <div class="testi-top">
+          <div class="testi-stars" itemprop="reviewRating" itemscope itemtype="https://schema.org/Rating">
+            <meta itemprop="ratingValue" content="{{ t.rating }}">
+            {% for s in t.get_stars %}⭐{% endfor %}
+          </div>
+          <div class="testi-quote-icon">"</div>
+        </div>
+        <p class="testi-text" itemprop="reviewBody">"{{ t.review }}"</p>
+        <div class="testi-author" itemprop="author" itemscope itemtype="https://schema.org/Person">
+          <div class="testi-avatar">{{ t.name|slice:":1"|upper }}</div>
+          <div>
+            <strong itemprop="name">{{ t.name }}</strong>
+            {% if t.service %}<span>{{ t.service }}</span>{% endif %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="section-cta">
+      <a href="{% url 'testimonials' %}" class="btn-outline">Read All Reviews →</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ═══════════════════════════════ FAQ ═══════════════════════════════ -->
+{% if faqs %}
+<section class="section faq-section" aria-labelledby="faq-heading">
+  <div class="container faq-container">
+    <div class="section-header">
+      <span class="eyebrow">Got Questions?</span>
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list" itemscope itemtype="https://schema.org/FAQPage">
+      {% for faq in faqs %}
+      <div class="faq-item" onclick="toggleFaq(this)" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <div class="faq-q" itemprop="name">
+          <span>{{ faq.question }}</span>
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/></svg>
+        </div>
+        <div class="faq-a" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+          <div itemprop="text">{{ faq.answer }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<!-- ═══════════════════════════════ LOCATION & MAP ═══════════════════════════════ -->
+<section class="section location-section" aria-labelledby="location-heading">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Find Us</span>
+      <h2 id="location-heading">Visit Firoz Dental Hospital</h2>
+      <p>Conveniently located in the heart of Tirupati, near Municipal Office Junction.</p>
+    </div>
+
+    <div class="location-grid">
+      <!-- INFO CARDS -->
+      <div class="location-info-col">
+        <div class="loc-info-card">
+          <div class="loc-card">
+            <div class="loc-icon">📍</div>
+            <div>
+              <h4>Clinic Address</h4>
+              <p>Municipal Office Junction, Mosque Road,<br>Opposite Khazana Jewellers,<br><strong>Tirupati – 517501, Andhra Pradesh</strong></p>
+              <a href="https://maps.google.com/?q=13.6288,79.4192" target="_blank" rel="noopener" class="loc-link">
+                Open in Google Maps →
+              </a>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon">🕒</div>
+            <div>
+              <h4>Clinic Hours</h4>
+              <table class="hours-table">
+                <tr><td>Monday – Friday</td><td><span class="open-badge">9:00 AM – 8:00 PM</span></td></tr>
+                <tr><td>Saturday</td><td><span class="open-badge">9:00 AM – 6:00 PM</span></td></tr>
+                <tr><td>Sunday</td><td><span class="appt-badge">By Appointment</span></td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon">📞</div>
+            <div>
+              <h4>Contact</h4>
+              <a href="tel:+919876543210" class="loc-phone">+91 98765 43210</a>
+              <a href="mailto:info@firozdentaltirupati.com" class="loc-email">info@firozdentaltirupati.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="directions-actions">
+          <a href="https://maps.google.com/?q=Firoz+Dental+Hospital+Mosque+Road+Tirupati" target="_blank" rel="noopener" class="dir-btn google">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Google Maps Directions
+          </a>
+          <a href="https://wa.me/919876543210?text=Hi%2C%20I%20need%20directions%20to%20Firoz%20Dental%20Hospital" target="_blank" rel="noopener" class="dir-btn wa">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+            Ask via WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- ENHANCED MAP -->
+      <div class="map-col">
+        <div class="map-wrapper">
+          <div class="map-header">
+            <img src="{% static 'images/logo.png' %}" alt="Firoz Dental" width="32" height="32">
+            <div>
+              <strong>Firoz Dental Hospital</strong>
+              <span>Tirupati, Andhra Pradesh</span>
+            </div>
+            <a href="https://maps.google.com/?q=13.6288,79.4192" target="_blank" rel="noopener" class="map-open-btn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+              Open Full Map
+            </a>
+          </div>
+          <iframe
+            title="Firoz Dental Hospital Location – Tirupati"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.097!2d79.4167!3d13.6294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4d4b5e17fcc4b7%3A0x5e22a3ce3f38c4de!2sTirupati%2C%20Andhra%20Pradesh!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            aria-label="Map showing Firoz Dental Hospital location in Tirupati">
+          </iframe>
+          <div class="map-footer">
+            <span>📍 Municipal Office Junction, Mosque Road, Tirupati</span>
+            <a href="https://maps.google.com/dir/?api=1&destination=13.6288,79.4192&travelmode=driving" target="_blank" rel="noopener">
+              🚗 Get Driving Directions
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}

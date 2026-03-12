@@ -1,0 +1,66 @@
+{% extends 'clinic/base.html' %}
+{% load static %}
+{% block title %}Book Dental Appointment in Tirupati – Firoz Dental Hospital{% endblock %}
+{% block meta_desc %}Book a dental appointment at Firoz Dental Hospital Tirupati. Fast confirmation within 2 hours. Call +91 98765 43210 or fill the online form.{% endblock %}
+{% block canonical_path %}/appointment/{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb"><a href="{% url 'home' %}">Home</a> › Book Appointment</nav>
+    <h1>Book an Appointment</h1>
+    <p>We confirm your appointment within 2 hours — same-day emergency slots available</p>
+  </div>
+</section>
+<section class="section appt-section">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-left">
+        <span class="eyebrow">Schedule a Visit</span>
+        <h2>Easy Appointment Booking</h2>
+        <p>Fill in the form and our team will call you to confirm. Walk-ins are also welcome during clinic hours.</p>
+        <ul class="appt-perks">
+          <li><span class="perk-check">✓</span> Free first consultation</li>
+          <li><span class="perk-check">✓</span> Morning & evening slots available</li>
+          <li><span class="perk-check">✓</span> Same-day emergency care</li>
+          <li><span class="perk-check">✓</span> Call & SMS confirmation</li>
+          <li><span class="perk-check">✓</span> Kids-friendly clinic</li>
+          <li><span class="perk-check">✓</span> Flexible payment options</li>
+        </ul>
+        <div style="margin-top:2rem;background:white;border-radius:var(--r);padding:1.5rem;border:1px solid var(--border)">
+          <p style="font-weight:700;margin-bottom:1rem">📍 Clinic Details</p>
+          <p style="font-size:.9rem;color:var(--text-mid);line-height:1.7">Municipal Office Junction, Mosque Road,<br>Opposite Khazana Jewellers,<br>Tirupati – 517501, Andhra Pradesh</p>
+          <p style="margin-top:.8rem"><a href="tel:+919876543210" style="color:var(--blue);font-weight:700;font-size:1.1rem">📞 +91 98765 43210</a></p>
+          <p style="margin-top:.3rem;font-size:.88rem;color:var(--text-light)">🕒 Mon–Sat: 9AM–8PM | Sun: By Appointment</p>
+        </div>
+        <div class="appt-contact-quick" style="margin-top:1.2rem">
+          <a href="https://wa.me/919876543210" target="_blank" class="quick-contact-btn whatsapp-quick">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+            WhatsApp: Instant Response
+          </a>
+        </div>
+      </div>
+      <div class="appt-form-card">
+        <div class="form-card-header">
+          <img src="{% static 'images/logo.png' %}" alt="Firoz Dental" width="44" height="44">
+          <div><strong>Book Your Visit</strong><span>We respond within 2 hours</span></div>
+        </div>
+        <form method="post" class="appt-form">
+          {% csrf_token %}
+          <div class="form-2col">
+            <div class="form-group"><label>Full Name *</label>{{ form.name }}</div>
+            <div class="form-group"><label>Phone Number *</label>{{ form.phone }}</div>
+          </div>
+          <div class="form-group"><label>Email Address</label>{{ form.email }}</div>
+          <div class="form-2col">
+            <div class="form-group"><label>Select Service</label>{{ form.service }}</div>
+            <div class="form-group"><label>Preferred Date *</label>{{ form.preferred_date }}</div>
+          </div>
+          <div class="form-group"><label>Message (optional)</label>{{ form.message }}</div>
+          {% for field in form %}{% if field.errors %}<p class="form-error">{{ field.errors }}</p>{% endif %}{% endfor %}
+          <button type="submit" class="btn-submit">Confirm Appointment <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'clinic/base.html' %}
+{% block title %}Patient Reviews – Firoz Dental Hospital Tirupati{% endblock %}
+{% block meta_desc %}Read genuine patient reviews of Firoz Dental Hospital, Tirupati. 150+ happy patients. 4.9 star rating.{% endblock %}
+{% block canonical_path %}/testimonials/{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb"><a href="{% url 'home' %}">Home</a> › Testimonials</nav>
+    <h1>Patient Testimonials</h1>
+    <p>Real stories from our patients across Tirupati — 150+ reviews, 4.9 stars</p>
+  </div>
+</section>
+<section class="section testi-section">
+  <div class="container">
+    {% if testimonials %}
+    <div class="testi-grid">
+      {% for t in testimonials %}
+      <article class="testi-card animate-on-scroll" itemscope itemtype="https://schema.org/Review">
+        <div class="testi-top">
+          <div class="testi-stars">{% for s in t.get_stars %}⭐{% endfor %}</div>
+          <div class="testi-quote-icon">"</div>
+        </div>
+        <p class="testi-text" itemprop="reviewBody">"{{ t.review }}"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">{{ t.name|slice:":1"|upper }}</div>
+          <div><strong>{{ t.name }}</strong>{% if t.service %}<span>{{ t.service }}</span>{% endif %}</div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p style="text-align:center;color:var(--text-light)">Testimonials will appear here after approval in admin panel.</p>
+    {% endif %}
+    <div class="section-cta mt-3">
+      <a href="{% url 'appointment' %}" class="btn-primary">Book Your Appointment →</a>
+    </div>
+  </div>
+</section>
+{% endblock %}

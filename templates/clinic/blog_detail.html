@@ -1,0 +1,55 @@
+{% extends 'clinic/base.html' %}
+{% load static %}
+{% block title %}{{ post.title }} – Firoz Dental Hospital{% endblock %}
+{% block meta_desc %}{{ post.excerpt|truncatewords:25 }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_title %}{{ post.title }}{% endblock %}
+{% block og_desc %}{{ post.excerpt|truncatewords:25 }}{% endblock %}
+{% block canonical_path %}/blog/{{ post.slug }}/{% endblock %}
+{% block schema %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "{{ post.title }}",
+  "description": "{{ post.excerpt }}",
+  "author": {"@type": "Person", "name": "{{ post.author }}"},
+  "publisher": {"@type": "Organization", "name": "Firoz Dental Hospital"},
+  "datePublished": "{{ post.created_at|date:'Y-m-d' }}"
+}
+</script>
+{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb"><a href="{% url 'home' %}">Home</a> › <a href="{% url 'blog' %}">Blog</a> › {{ post.title|truncatewords:6 }}</nav>
+    <h1>{{ post.title }}</h1>
+    <p>By {{ post.author }} | {{ post.created_at|date:"d M Y" }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="blog-detail-grid">
+      <article class="blog-content" itemscope itemtype="https://schema.org/Article">
+        {% if post.image %}<img src="{{ post.image.url }}" alt="{{ post.title }}" style="width:100%;border-radius:var(--r);margin-bottom:2rem">{% endif %}
+        <div itemprop="articleBody">{{ post.content|linebreaks }}</div>
+      </article>
+      <aside>
+        <div class="svc-sidebar">
+          <div style="text-align:center;margin-bottom:1.5rem">
+            <img src="{% static 'images/logo.png' %}" alt="Firoz Dental" width="60" height="60" style="margin:0 auto;border-radius:8px">
+          </div>
+          <h4>Recent Articles</h4>
+          {% for p in recent %}
+          <a href="{% url 'blog_detail' p.slug %}" class="sidebar-link">📝 {{ p.title|truncatewords:7 }}</a>
+          {% endfor %}
+          <div class="sidebar-cta-box" style="margin-top:1.5rem">
+            <p>Have a dental concern?</p>
+            <a href="{% url 'appointment' %}" class="btn-primary" style="font-size:.85rem;padding:.65rem 1.2rem;display:inline-flex">📅 Book Appointment</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+{% endblock %}

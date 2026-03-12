@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {% load static %}
+
+  <!-- PRIMARY SEO -->
+  <title>{% block title %}Firoz Dental Hospital – Best Dentist in Tirupati | Dental Implants, Root Canal, Teeth Whitening{% endblock %}</title>
+  <meta name="description" content="{% block meta_desc %}Firoz Dental Hospital in Tirupati – Advanced dental care since 2012. Expert dentists for implants, root canal, teeth whitening, orthodontics & cosmetic dentistry. Book appointment now!{% endblock %}">
+  <meta name="keywords" content="{% block meta_keywords %}dentist in Tirupati, dental clinic Tirupati, dental implants Tirupati, root canal Tirupati, teeth whitening Tirupati, orthodontics Tirupati, cosmetic dentist Tirupati, best dentist Tirupati, Firoz Dental Hospital{% endblock %}">
+  <meta name="author" content="Firoz Dental Hospital">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="IN-AP">
+  <meta name="geo.placename" content="Tirupati">
+  <meta name="geo.position" content="13.6288;79.4192">
+  <meta name="ICBM" content="13.6288, 79.4192">
+  <link rel="canonical" href="https://firozdentaltirupati.com{% block canonical_path %}/{% endblock %}">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}Firoz Dental Hospital – Best Dentist in Tirupati{% endblock %}">
+  <meta property="og:description" content="{% block og_desc %}Advanced dental care in Tirupati since 2012. Book your appointment today!{% endblock %}">
+  <meta property="og:image" content="{% static 'images/logo.png' %}">
+  <meta property="og:url" content="https://firozdentaltirupati.com">
+  <meta property="og:site_name" content="Firoz Dental Hospital">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Firoz Dental Hospital – Best Dentist in Tirupati">
+  <meta name="twitter:description" content="Advanced dental care in Tirupati since 2012.">
+  <meta name="twitter:image" content="{% static 'images/logo.png' %}">
+
+  <!-- LOCAL BUSINESS SCHEMA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Firoz Dental Hospital",
+    "image": "https://firozdentaltirupati.com/static/images/logo.png",
+    "description": "Advanced dental care in Tirupati since 2012. Services include dental implants, root canal, teeth whitening, orthodontics and cosmetic dentistry.",
+    "url": "https://firozdentaltirupati.com",
+    "telephone": "+91-98765-43210",
+    "email": "info@firozdentaltirupati.com",
+    "foundingDate": "2012",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Municipal Office Junction, Mosque Road, Opposite Khazana Jewellers",
+      "addressLocality": "Tirupati",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "517501",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 13.6288,
+      "longitude": 79.4192
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    ],
+    "priceRange": "₹₹",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "150"
+    },
+    "hasMap": "https://maps.google.com/?q=Firoz+Dental+Hospital+Tirupati",
+    "sameAs": [
+      "https://www.facebook.com/firozdentaltirupati",
+      "https://www.instagram.com/firozdentaltirupati"
+    ],
+    "medicalSpecialty": [
+      "Dentistry",
+      "Orthodontics",
+      "Cosmetic Dentistry",
+      "Oral Surgery",
+      "Periodontics"
+    ]
+  }
+  </script>
+  {% block schema %}{% endblock %}
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <span>📍 Mosque Road, Tirupati</span>
+      <span class="topbar-divider">|</span>
+      <span>🕒 Mon–Sat: 9AM – 8PM</span>
+    </div>
+    <div class="topbar-right">
+      <a href="tel:+919876543210">📞 +91 98765 43210</a>
+      <a href="mailto:info@firozdentaltirupati.com">✉️ info@firozdentaltirupati.com</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="{% url 'home' %}" aria-label="Firoz Dental Hospital Home">
+      <img src="{% static 'images/logo.png' %}" alt="Firoz Dental Hospital Logo" class="logo-img" width="58" height="58">
+      <div class="logo-text">
+        <span class="logo-main">FIROZ</span>
+        <span class="logo-sub">Dental Hospital</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+      <li><a href="{% url 'home' %}">Home</a></li>
+      <li><a href="{% url 'about' %}">About</a></li>
+      <li class="dropdown">
+        <a href="{% url 'services' %}" aria-haspopup="true">Services <svg width="10" height="6" viewBox="0 0 10 6" fill="currentColor"><path d="M0 0l5 6 5-6z"/></svg></a>
+        <div class="dropdown-menu" role="menu">
+          <a href="{% url 'service_detail' 'dental-implants' %}">🦷 Dental Implants</a>
+          <a href="{% url 'service_detail' 'root-canal' %}">💊 Root Canal</a>
+          <a href="{% url 'service_detail' 'teeth-whitening' %}">✨ Teeth Whitening</a>
+          <a href="{% url 'service_detail' 'orthodontics' %}">😁 Orthodontics</a>
+          <a href="{% url 'service_detail' 'cosmetic-dentistry' %}">💎 Cosmetic Dentistry</a>
+          <a href="{% url 'service_detail' 'gum-treatments' %}">🌿 Gum Treatments</a>
+          <a href="{% url 'service_detail' 'dental-surgery' %}">🔬 Dental Surgery</a>
+          <a href="{% url 'service_detail' 'pediatric-dentistry' %}">👶 Pediatric Dentistry</a>
+        </div>
+      </li>
+      <li><a href="{% url 'testimonials' %}">Testimonials</a></li>
+      <li><a href="{% url 'blog' %}">Blog</a></li>
+      <li><a href="{% url 'contact' %}">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="tel:+919876543210" class="btn-call" aria-label="Call Now">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+        Call Now
+      </a>
+      <a href="{% url 'appointment' %}" class="btn-appt">Book Appointment</a>
+    </div>
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ALERT MESSAGES -->
+{% if messages %}
+<div class="messages-container" role="alert" aria-live="polite">
+  {% for message in messages %}
+  <div class="alert alert-success">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
+    {{ message }}
+    <button onclick="this.parentElement.remove()" aria-label="Close">✕</button>
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+<main id="main-content">
+  {% block content %}{% endblock %}
+</main>
+
+<!-- FOOTER -->
+<footer itemscope itemtype="https://schema.org/LocalBusiness">
+  <div class="footer-wave">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C360,60 1080,0 1440,30 L1440,0 L0,0 Z" fill="white"/></svg>
+  </div>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="{% url 'home' %}" class="footer-logo-wrap">
+        <img src="{% static 'images/logo.png' %}" alt="Firoz Dental Hospital" width="70" height="70">
+        <div>
+          <span class="footer-logo-main">FIROZ</span>
+          <span class="footer-logo-sub">Dental Hospital</span>
+        </div>
+      </a>
+      <p itemprop="description">Modern dental care for the whole family in Tirupati since 2012. Advanced technology, experienced dentists, affordable prices.</p>
+      <div class="footer-ratings">
+        <span class="rating-stars">⭐⭐⭐⭐⭐</span>
+        <span>4.9/5 – 150+ Reviews</span>
+      </div>
+      <div class="footer-social">
+        <a href="https://facebook.com/firozdentaltirupati" target="_blank" rel="noopener" aria-label="Facebook" class="social-btn fb">f</a>
+        <a href="https://instagram.com/firozdentaltirupati" target="_blank" rel="noopener" aria-label="Instagram" class="social-btn ig">in</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube" class="social-btn yt">▶</a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-btn wa">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.019-1.374l-.36-.214-3.729.883.928-3.63-.236-.372A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="{% url 'home' %}">🏠 Home</a></li>
+        <li><a href="{% url 'about' %}">ℹ️ About Us</a></li>
+        <li><a href="{% url 'services' %}">🦷 All Services</a></li>
+        <li><a href="{% url 'testimonials' %}">⭐ Testimonials</a></li>
+        <li><a href="{% url 'blog' %}">📝 Dental Blog</a></li>
+        <li><a href="{% url 'appointment' %}">📅 Book Appointment</a></li>
+        <li><a href="{% url 'contact' %}">📞 Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="{% url 'service_detail' 'dental-implants' %}">Dental Implants</a></li>
+        <li><a href="{% url 'service_detail' 'root-canal' %}">Root Canal Treatment</a></li>
+        <li><a href="{% url 'service_detail' 'teeth-whitening' %}">Teeth Whitening</a></li>
+        <li><a href="{% url 'service_detail' 'orthodontics' %}">Orthodontics / Braces</a></li>
+        <li><a href="{% url 'service_detail' 'cosmetic-dentistry' %}">Cosmetic Dentistry</a></li>
+        <li><a href="{% url 'service_detail' 'gum-treatments' %}">Gum Treatments</a></li>
+        <li><a href="{% url 'service_detail' 'dental-surgery' %}">Dental Surgery</a></li>
+        <li><a href="{% url 'service_detail' 'pediatric-dentistry' %}">Pediatric Dentistry</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Visit Us</h4>
+      <div class="footer-contact-item" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+        <div class="fc-icon">📍</div>
+        <div>
+          <span itemprop="streetAddress">Municipal Office Junction, Mosque Road, Opposite Khazana Jewellers</span><br>
+          <span itemprop="addressLocality">Tirupati</span> – <span itemprop="postalCode">517501</span><br>
+          <span itemprop="addressRegion">Andhra Pradesh</span>
+        </div>
+      </div>
+      <div class="footer-contact-item">
+        <div class="fc-icon">📞</div>
+        <a href="tel:+919876543210" itemprop="telephone">+91 98765 43210</a>
+      </div>
+      <div class="footer-contact-item">
+        <div class="fc-icon">✉️</div>
+        <a href="mailto:info@firozdentaltirupati.com" itemprop="email">info@firozdentaltirupati.com</a>
+      </div>
+      <div class="footer-contact-item">
+        <div class="fc-icon">🕒</div>
+        <div>
+          <strong>Mon – Sat:</strong> 9:00 AM – 8:00 PM<br>
+          <strong>Sunday:</strong> By Appointment Only
+        </div>
+      </div>
+      <a href="https://maps.google.com/?q=Firoz+Dental+Hospital+Tirupati+Mosque+Road" target="_blank" rel="noopener" class="directions-btn">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M21.71 11.29l-9-9a1 1 0 00-1.42 0l-9 9a1 1 0 000 1.42l9 9a1 1 0 001.42 0l9-9a1 1 0 000-1.42zM14 14.5V12h-4v3H8v-4a1 1 0 011-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>
+        Get Directions
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-inner">
+      <p>© 2024 <strong>Firoz Dental Hospital</strong>, Tirupati, Andhra Pradesh. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20Firoz%20Dental%20Hospital%20Tirupati"
+   class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white" width="30" height="30">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.112 1.527 5.836L0 24l6.324-1.499A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.019-1.374l-.36-.214-3.729.883.928-3.63-.236-.372A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+  </svg>
+  <span class="fab-tooltip">Chat with us!</span>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+</button>
+
+<script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>

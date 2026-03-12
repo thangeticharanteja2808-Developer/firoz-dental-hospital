@@ -1,0 +1,38 @@
+{% extends 'clinic/base.html' %}
+{% block title %}Dental Health Blog – Firoz Dental Hospital Tirupati{% endblock %}
+{% block meta_desc %}Read dental health tips, treatment guides and oral care advice from the experts at Firoz Dental Hospital, Tirupati.{% endblock %}
+{% block canonical_path %}/blog/{% endblock %}
+{% block content %}
+<section class="page-hero page-offset">
+  <div class="container">
+    <nav class="breadcrumb"><a href="{% url 'home' %}">Home</a> › Blog</nav>
+    <h1>Dental Health Blog</h1>
+    <p>Expert tips and insights for a healthier, brighter smile</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {% if posts %}
+    <div class="blog-grid">
+      {% for post in posts %}
+      <a href="{% url 'blog_detail' post.slug %}" class="blog-card animate-on-scroll" itemscope itemtype="https://schema.org/Article">
+        <div class="blog-thumb">{% if post.image %}<img src="{{ post.image.url }}" alt="{{ post.title }}" itemprop="image">{% else %}🦷{% endif %}</div>
+        <div class="blog-body">
+          <div class="blog-meta">
+            <span>📅 {{ post.created_at|date:"d M Y" }}</span>
+            <span>•</span>
+            <span>✍️ {{ post.author }}</span>
+          </div>
+          <h3 itemprop="headline">{{ post.title }}</h3>
+          <p>{{ post.excerpt|truncatewords:22 }}</p>
+          <span class="blog-read-more">Read Article →</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p style="text-align:center;color:var(--text-light)">Blog posts will appear here. Add them in admin panel.</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}
